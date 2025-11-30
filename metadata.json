@@ -1,0 +1,5 @@
+{
+  "name": "RadioFoley AI v4",
+  "description": "An intelligent real-time ambient sound and foley generator for narratives, powered by Gemini.",
+  "requestFramePermissions": []
+}
